@@ -233,7 +233,7 @@ export default function PricingPage() {
           <DsSection family="grey" flushTop>
             <Shell width="wide">
               {/* Plan Cards */}
-              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+              <div className={`grid md:grid-cols-2 gap-5 items-stretch ${mode === "y" ? "lg:grid-cols-4" : "lg:grid-cols-3 lg:max-w-[75%] lg:mx-auto"}`}>
                 {plans.filter((plan) => mode === "y" || plan.monthly).map((plan) => {
                   const featured = plan.featured;
                   /* A plan sold on annual billing only shows its annual card even in
