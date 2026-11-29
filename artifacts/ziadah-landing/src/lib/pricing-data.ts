@@ -67,7 +67,7 @@ const PRICES: Record<PlanKey, Record<Currency, {
   m: string | number; y: string | number; annual: string | number; orig: string; disc: string;
 }>> = {
   s: {
-    sar: { m: 29, y: 24, annual: 290, orig: "348", disc: "17%" },
+    sar: { m: 29, y: 79, annual: 790, orig: "948", disc: "17%" },
     usd: { m: 10, y: 8, annual: 100, orig: "120", disc: "17%" },
   },
   g: {

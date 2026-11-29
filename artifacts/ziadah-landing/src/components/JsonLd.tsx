@@ -85,11 +85,11 @@ export function SoftwareAppSchema() {
       {
         "@type": "Offer",
         name: "باقة الانطلاقة",
-        price: "24",
+        price: "79",
         priceCurrency: "SAR",
         priceSpecification: {
           "@type": "UnitPriceSpecification",
-          price: "24",
+          price: "79",
           priceCurrency: "SAR",
           unitText: "Monthly"
         }
@@ -475,10 +475,10 @@ export function PricingPageSchema() {
             brand: { "@type": "Brand", name: "Ziadah" },
             offers: {
               "@type": "Offer",
-              price: "24",
+              price: "79",
               priceCurrency: "SAR",
               priceSpecification: [
-                { "@type": "UnitPriceSpecification", price: "24", priceCurrency: "SAR", unitText: "MONTH", name: isAr ? "سنوي" : "Annual billing" },
+                { "@type": "UnitPriceSpecification", price: "79", priceCurrency: "SAR", unitText: "MONTH", name: isAr ? "سنوي" : "Annual billing" },
               ],
               availability: "https://schema.org/InStock",
               url,
